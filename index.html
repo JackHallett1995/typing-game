@@ -5,50 +5,65 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link href="/src/style.css" rel="stylesheet">
   
   <title>Frontend Mentor | Typing Speed Test</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+</head>
+<body class="">
+  <header>
+    <div class="">
+      <img class="w-25" src="/src/images/logo.png" alt="Jack Hallet Logo">
+      Personal best: <!-- PB --> WPM
+    </div>
+    <nav>
+
+    </nav>
+  </header>
+  <main id="game-container" class="max-w-1216">
+    <section id="game-state">
+      <h1 class="sr-only">Typing Speed Test</h1>
+      <div id="game-options" class="flex">
+        <div id="game-stats">
+          WPM: <!-- WPM -->
+          Accuracy: <!-- Accuracy -->
+          Time: <!-- Time -->
+        </div>
+        <div id="game-difficulty">
+          Difficulty:
+          Easy
+          Medium
+          Hard
+        </div>
+        <div id="game-mode">
+          Mode:
+          Timed (60s)
+          Passage
+        </div>
+      </div>
+      <input id="game-input" type="text" placeholder="Start typing here..." disabled>
+      <button>
+        Start Typing Test
+      </button>
+      Or click the text and start typing
+      <!-- Passage -->
+    </section>
+    <section id="results-state" hidden>
+      <img id="icon" />
+      <h1>Test Complete!</h1>
+      <p>Solid run. Keep pushing to beat your high score.</p>
+      <div>
+        WPM: <!-- WPM -->
+        Accuracy: <!-- Accuracy -->
+        Characters: <!-- Correct/Incorrect -->
+      </div>
+      <button>Go Again</button>
+    </section>
+  </main>
   <style>
     .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
   </style>
-</head>
-<body>
-
-  Personal best: <!-- PB --> WPM
-
-  WPM: <!-- WPM -->
-  Accuracy: <!-- Accuracy -->
-  Time: <!-- Time -->
-
-  Difficulty:
-  Easy
-  Medium
-  Hard
-
-  Mode:
-  Timed (60s)
-  Passage
-
-  <!-- Passage -->
-
-  Start Typing Test
-  Or click the text and start typing
-
-  <!-- Test Complete Start -->
-
-  Test Complete!
-  Solid run. Keep pushing to beat your high score.
-
-  WPM: <!-- WPM -->
-  Accuracy: <!-- Accuracy -->
-  Characters: <!-- Correct/Incorrect -->
-
-  Go Again
-  
-  <!-- Test Complete End -->
-
   <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
